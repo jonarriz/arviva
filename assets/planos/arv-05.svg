@@ -1,0 +1,17 @@
+<svg viewBox="0 0 760 440" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="75" y="75" width="95" height="285" fill="#ECEAE4" stroke="#6E6D68" stroke-width="0.9"/>
+          <line x1="170" y1="70" x2="170" y2="365" stroke="#1D1D1B" stroke-width="2.8"/>
+          <rect x="170" y="75" width="185" height="285" fill="#F6F5F1" stroke="#6E6D68" stroke-width="0.9"/>
+          <g fill="#E3DED2" stroke="#1D1D1B" stroke-width="1.2">
+            <rect x="178" y="98" width="168" height="32"/><rect x="178" y="166" width="168" height="32"/>
+            <rect x="178" y="234" width="168" height="32"/><rect x="178" y="302" width="168" height="32"/>
+          </g>
+          <rect x="184" y="104" width="20" height="20" fill="#F6F5F1" stroke="#1D1D1B" stroke-width="1"/>
+          <rect x="184" y="240" width="20" height="20" fill="#F6F5F1" stroke="#1D1D1B" stroke-width="1"/>
+          <rect x="425" y="255" width="265" height="58" fill="#ECEAE4" stroke="#1D1D1B" stroke-width="1.1"/>
+          <path d="M505 170 V295 H528" stroke="#1D1D1B" stroke-width="3.2"/>
+          <rect x="532" y="178" width="128" height="48" fill="#E3DED2" stroke="#1D1D1B" stroke-width="1.5"/>
+          <text x="425" y="115" font-family="IBM Plex Mono, monospace" font-size="9" fill="#6E6D68">1 · PLETINA ACERO CORTEN e=6 mm</text>
+          <text x="425" y="133" font-family="IBM Plex Mono, monospace" font-size="9" fill="#6E6D68">2 · TRAVIESA DE ROBLE + BALIZA IP67</text>
+          <text x="45" y="415" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#1D1D1B">ARV-05 · DETALLE CONSTRUCTIVO DE URBANIZACIÓN EXTERIOR Y JARDÍN · E 1:20</text>
+        </svg>

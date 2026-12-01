@@ -1,0 +1,1 @@
+Coloca aquí tus fotografías optimizadas en formato .webp (ej. 01-vivienda-jardin.webp ... 06-detalle-cubierta.webp) y actualiza la propiedad "photo" en PROJECTS_DATA dentro de index.html si deseas añadir nuevas obras en el futuro.
